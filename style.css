@@ -1,0 +1,35 @@
+body {
+  background-color: rgba(120, 156, 120, 1);
+}
+
+body {
+  background: rgba(166, 213, 227, 0.3) /
+}
+
+p {
+  font-family: courier new;
+  tex-align: center;
+  font-size: 20px;
+  color: black;
+}
+
+img {
+  display: block;
+  margin: auto;
+  width: 25%;
+}
+
+h1 {
+  font-size: 50px;
+  text-align: center;
+  background: -webkit-linear-gradient(midnightblue, indigo, rebeccapurple);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+div {
+    background-color:rgba(90, 117, 95, 1);
+    text-align: center;
+}
+
+
